@@ -1087,4 +1087,11 @@ interface IActivityManager {
     @EnforcePermission("MANAGE_ACTIVITY_TASKS")
     void setPrewarmedApps(in @nullable List<String> added, in @nullable List<String> removed,
             int userId, boolean triggerOomAdjUpdate);
+
+    /**
+     * @hide
+     *
+     *  Should disable touch if three fingers to screen shot is active?
+     */
+    boolean isSwipeToScreenshotGestureActive();
 }
